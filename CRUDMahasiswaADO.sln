@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CRUDMahasiswaADO", "CRUDMahasiswaADO\CRUDMahasiswaADO.csproj", "{34FD16B4-F400-4545-A440-E65BC71EE185}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{34FD16B4-F400-4545-A440-E65BC71EE185}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{34FD16B4-F400-4545-A440-E65BC71EE185}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{34FD16B4-F400-4545-A440-E65BC71EE185}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{34FD16B4-F400-4545-A440-E65BC71EE185}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9372B960-FC47-43E1-A0C0-32E30A539683}
+	EndGlobalSection
+EndGlobal
