@@ -43,7 +43,7 @@
             this.btnConnect = new System.Windows.Forms.Button();
             this.btnLoad = new System.Windows.Forms.Button();
             this.dataGridView1 = new System.Windows.Forms.DataGridView();
-            this.button1 = new System.Windows.Forms.Button();
+            this.btnInsert_Click = new System.Windows.Forms.Button();
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
             this.SuspendLayout();
             // 
@@ -187,21 +187,22 @@
             this.dataGridView1.TabIndex = 14;
             this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.dataGridView1_CellContentClick);
             // 
-            // button1
+            // btnInsert_Click
             // 
-            this.button1.Location = new System.Drawing.Point(389, 110);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(142, 23);
-            this.button1.TabIndex = 15;
-            this.button1.Text = "button1";
-            this.button1.UseVisualStyleBackColor = true;
+            this.btnInsert_Click.Location = new System.Drawing.Point(389, 110);
+            this.btnInsert_Click.Name = "btnInsert_Click";
+            this.btnInsert_Click.Size = new System.Drawing.Size(142, 23);
+            this.btnInsert_Click.TabIndex = 15;
+            this.btnInsert_Click.Text = "insert";
+            this.btnInsert_Click.UseVisualStyleBackColor = true;
+            this.btnInsert_Click.Click += new System.EventHandler(this.button1_Click);
             // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1059, 647);
-            this.Controls.Add(this.button1);
+            this.Controls.Add(this.btnInsert_Click);
             this.Controls.Add(this.dataGridView1);
             this.Controls.Add(this.btnLoad);
             this.Controls.Add(this.btnConnect);
@@ -243,7 +244,7 @@
         private System.Windows.Forms.Button btnConnect;
         private System.Windows.Forms.Button btnLoad;
         private System.Windows.Forms.DataGridView dataGridView1;
-        private System.Windows.Forms.Button button1;
+        private System.Windows.Forms.Button btnInsert_Click;
     }
 }
 
