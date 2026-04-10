@@ -54,6 +54,7 @@
             this.label1.Size = new System.Drawing.Size(31, 16);
             this.label1.TabIndex = 0;
             this.label1.Text = "NIM";
+            this.label1.Click += new System.EventHandler(this.label1_Click);
             // 
             // txtNIM
             // 
@@ -61,6 +62,7 @@
             this.txtNIM.Name = "txtNIM";
             this.txtNIM.Size = new System.Drawing.Size(100, 22);
             this.txtNIM.TabIndex = 1;
+            this.txtNIM.TextChanged += new System.EventHandler(this.txtNIM_TextChanged);
             // 
             // label2
             // 
@@ -70,6 +72,7 @@
             this.label2.Size = new System.Drawing.Size(44, 16);
             this.label2.TabIndex = 2;
             this.label2.Text = "Nama";
+            this.label2.Click += new System.EventHandler(this.label2_Click);
             // 
             // label4
             // 
@@ -79,6 +82,7 @@
             this.label4.Size = new System.Drawing.Size(90, 16);
             this.label4.TabIndex = 3;
             this.label4.Text = "Jenis Kelamin";
+            this.label4.Click += new System.EventHandler(this.label4_Click);
             // 
             // label5
             // 
@@ -88,6 +92,7 @@
             this.label5.Size = new System.Drawing.Size(90, 16);
             this.label5.TabIndex = 4;
             this.label5.Text = "Tanggal Lahir";
+            this.label5.Click += new System.EventHandler(this.label5_Click_1);
             // 
             // label3
             // 
@@ -107,6 +112,7 @@
             this.label6.Size = new System.Drawing.Size(74, 16);
             this.label6.TabIndex = 6;
             this.label6.Text = "Kode Prodi";
+            this.label6.Click += new System.EventHandler(this.label6_Click);
             // 
             // txtNama
             // 
@@ -114,6 +120,7 @@
             this.txtNama.Name = "txtNama";
             this.txtNama.Size = new System.Drawing.Size(100, 22);
             this.txtNama.TabIndex = 7;
+            this.txtNama.TextChanged += new System.EventHandler(this.txtNama_TextChanged);
             // 
             // txtAlamat
             // 
@@ -121,6 +128,7 @@
             this.txtAlamat.Name = "txtAlamat";
             this.txtAlamat.Size = new System.Drawing.Size(159, 22);
             this.txtAlamat.TabIndex = 8;
+            this.txtAlamat.TextChanged += new System.EventHandler(this.txtAlamat_TextChanged);
             // 
             // txtKodeProdi
             // 
@@ -128,6 +136,7 @@
             this.txtKodeProdi.Name = "txtKodeProdi";
             this.txtKodeProdi.Size = new System.Drawing.Size(100, 22);
             this.txtKodeProdi.TabIndex = 9;
+            this.txtKodeProdi.TextChanged += new System.EventHandler(this.txtKodeProdi_TextChanged);
             // 
             // cmbJK
             // 
@@ -136,6 +145,7 @@
             this.cmbJK.Name = "cmbJK";
             this.cmbJK.Size = new System.Drawing.Size(121, 24);
             this.cmbJK.TabIndex = 10;
+            this.cmbJK.SelectedIndexChanged += new System.EventHandler(this.cmbJK_SelectedIndexChanged);
             // 
             // dptTanggalLahir
             // 
@@ -143,6 +153,7 @@
             this.dptTanggalLahir.Name = "dptTanggalLahir";
             this.dptTanggalLahir.Size = new System.Drawing.Size(200, 22);
             this.dptTanggalLahir.TabIndex = 11;
+            this.dptTanggalLahir.ValueChanged += new System.EventHandler(this.dptTanggalLahir_ValueChanged);
             // 
             // btnConnect
             // 
@@ -162,6 +173,7 @@
             this.btnLoad.TabIndex = 13;
             this.btnLoad.Text = "Menampilkan Data";
             this.btnLoad.UseVisualStyleBackColor = true;
+            this.btnLoad.Click += new System.EventHandler(this.btnLoad_Click);
             // 
             // dataGridView1
             // 
@@ -196,6 +208,7 @@
             this.Controls.Add(this.label1);
             this.Name = "Form1";
             this.Text = "Form1";
+            this.Load += new System.EventHandler(this.Form1_Load);
             ((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
