@@ -46,6 +46,41 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="DBAKademikADODataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet2.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet2.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet3.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet3.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet4.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet4.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet5.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet5.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="DBAKademikADODataSet6.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>DBAKademikADODataSet6.xsd</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -66,6 +101,83 @@
       <AutoGen>True</AutoGen>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
+    <None Include="DBAKademikADODataSet.xsc">
+      <DependentUpon>DBAKademikADODataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet.xss">
+      <DependentUpon>DBAKademikADODataSet.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet1.xsc">
+      <DependentUpon>DBAKademikADODataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet1.xss">
+      <DependentUpon>DBAKademikADODataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet2.xsc">
+      <DependentUpon>DBAKademikADODataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet2.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet2.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet2.xss">
+      <DependentUpon>DBAKademikADODataSet2.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet3.xsc">
+      <DependentUpon>DBAKademikADODataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet3.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet3.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet3.xss">
+      <DependentUpon>DBAKademikADODataSet3.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet4.xsc">
+      <DependentUpon>DBAKademikADODataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet4.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet4.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet4.xss">
+      <DependentUpon>DBAKademikADODataSet4.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet5.xsc">
+      <DependentUpon>DBAKademikADODataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet5.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet5.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet5.xss">
+      <DependentUpon>DBAKademikADODataSet5.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet6.xsc">
+      <DependentUpon>DBAKademikADODataSet6.xsd</DependentUpon>
+    </None>
+    <None Include="DBAKademikADODataSet6.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>DBAKademikADODataSet6.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="DBAKademikADODataSet6.xss">
+      <DependentUpon>DBAKademikADODataSet6.xsd</DependentUpon>
+    </None>
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
